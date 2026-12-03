@@ -1,0 +1,16 @@
+.container {
+    height: 120px;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
