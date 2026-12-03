@@ -69,5 +69,5 @@ let b=30;
 let c=20;
 console.log(a<b && b>c);
 console.log(a>b || b>c);
-let d=true;
+let d=false;
 console.log(!d);
