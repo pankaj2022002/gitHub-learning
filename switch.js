@@ -13,6 +13,10 @@ switch(operator){
         sum=a*b;
         break;
     case'/':
+		if(b==0){
+			console.log("denominator never be zero")
+			break;
+		}
         sum=a/b;
         break;
     default:
